@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8.7",
+  "package": "com.shadowxray.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "refmap": "shadowxray.refmap.json",
+  "client": [
+    "SectionCompilerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
