@@ -194,6 +194,5 @@ idea {
 
 tasks.withType(JavaCompile).configureEach {
     options.compilerArgs += [
-        "-AoutRefMapFile=${project.mod_id}.refmap.json"
     ]
 }

@@ -19,7 +19,7 @@ import org.spongepowered.asm.mixin.injection.At;
 @Mixin(SectionCompiler.class)
 public abstract class SectionCompilerMixin {
 
-    @Redirect(
+    @Redirect(remap = false,
         method = "compile",
         at = @At(
             value = "INVOKE",
